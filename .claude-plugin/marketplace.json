@@ -1,0 +1,38 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "TungYuChiang-plugins",
+  "description": "TungYuChiang's Claude Code plugins collection",
+  "owner": {
+    "name": "TungYuChiang"
+  },
+  "plugins": [
+    {
+      "name": "dev",
+      "source": {
+        "source": "github",
+        "repo": "TungYuChiang/dev"
+      },
+      "description": "Development workflow skills: PRD decomposition, TDD loops, task-driven and chat-driven dev pipelines.",
+      "version": "1.0.0",
+      "author": {
+        "name": "TungYuChiang"
+      },
+      "repository": "https://github.com/TungYuChiang/dev",
+      "license": "MIT"
+    },
+    {
+      "name": "life",
+      "source": {
+        "source": "github",
+        "repo": "TungYuChiang/life"
+      },
+      "description": "Personal productivity skills: TickTick task management, YouTube transcript summarizer, Google Workspace CLI.",
+      "version": "1.0.0",
+      "author": {
+        "name": "TungYuChiang"
+      },
+      "repository": "https://github.com/TungYuChiang/life",
+      "license": "MIT"
+    }
+  ]
+}
